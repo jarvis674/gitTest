@@ -18,7 +18,7 @@ jobs:
     secrets: inherit
 
   build-deploy:
-    needs: sast-sbom
+    needs: secret-scan
     if: github.ref == 'refs/heads/main'
     uses: holdingforce/Test/.gitea/workflows/MSDevlop.yaml@main
     secrets: inherit

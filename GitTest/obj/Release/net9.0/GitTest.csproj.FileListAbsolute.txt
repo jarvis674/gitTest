@@ -1,0 +1,15 @@
+D:\giteaTest\GitTest\bin\Release\net9.0\GitTest.exe
+D:\giteaTest\GitTest\bin\Release\net9.0\GitTest.deps.json
+D:\giteaTest\GitTest\bin\Release\net9.0\GitTest.runtimeconfig.json
+D:\giteaTest\GitTest\bin\Release\net9.0\GitTest.dll
+D:\giteaTest\GitTest\bin\Release\net9.0\GitTest.pdb
+D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.AssemblyInfoInputs.cache
+D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.AssemblyInfo.cs
+D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.csproj.CoreCompileInputs.cache
+D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.sourcelink.json
+D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.dll
+D:\giteaTest\GitTest\obj\Release\net9.0\refint\GitTest.dll
+D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.pdb
+D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.genruntimeconfig.cache
+D:\giteaTest\GitTest\obj\Release\net9.0\ref\GitTest.dll
