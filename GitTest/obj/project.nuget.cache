@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "fJTY/78qQE8=",
+  "dgSpecHash": "1uZxgdMkMvs=",
   "success": true,
   "projectFilePath": "D:\\giteaTest\\GitTest\\GitTest.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Javis\\AppData\\Local\\Temp\\cursor-sandbox-cache\\5e40e727fdc40e96a53754e0adeadad6\\nuget\\microsoft.netcore.app.ref\\9.0.22\\microsoft.netcore.app.ref.9.0.22.nupkg.sha512",
+    "C:\\Users\\Javis\\AppData\\Local\\Temp\\cursor-sandbox-cache\\5e40e727fdc40e96a53754e0adeadad6\\nuget\\microsoft.windowsdesktop.app.ref\\9.0.22\\microsoft.windowsdesktop.app.ref.9.0.22.nupkg.sha512",
+    "C:\\Users\\Javis\\AppData\\Local\\Temp\\cursor-sandbox-cache\\5e40e727fdc40e96a53754e0adeadad6\\nuget\\microsoft.aspnetcore.app.ref\\9.0.22\\microsoft.aspnetcore.app.ref.9.0.22.nupkg.sha512",
+    "C:\\Users\\Javis\\AppData\\Local\\Temp\\cursor-sandbox-cache\\5e40e727fdc40e96a53754e0adeadad6\\nuget\\microsoft.netcore.app.host.win-x64\\9.0.22\\microsoft.netcore.app.host.win-x64.9.0.22.nupkg.sha512"
+  ],
   "logs": []
 }

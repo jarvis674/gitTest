@@ -13,3 +13,17 @@ D:\giteaTest\GitTest\obj\Release\net9.0\refint\GitTest.dll
 D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.pdb
 D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.genruntimeconfig.cache
 D:\giteaTest\GitTest\obj\Release\net9.0\ref\GitTest.dll
+D:\giteaTest\GitTest\bin\Release\net9.0\appsettings.Development.json
+D:\giteaTest\GitTest\bin\Release\net9.0\appsettings.json
+D:\giteaTest\GitTest\bin\Release\net9.0\hellow.html
+D:\giteaTest\GitTest\bin\Release\net9.0\GitTest.staticwebassets.endpoints.json
+D:\giteaTest\GitTest\obj\Release\net9.0\rpswa.dswa.cache.json
+D:\giteaTest\GitTest\obj\Release\net9.0\GitTest.MvcApplicationPartsAssemblyInfo.cache
+D:\giteaTest\GitTest\obj\Release\net9.0\rjimswa.dswa.cache.json
+D:\giteaTest\GitTest\obj\Release\net9.0\rjsmrazor.dswa.cache.json
+D:\giteaTest\GitTest\obj\Release\net9.0\rjsmcshtml.dswa.cache.json
+D:\giteaTest\GitTest\obj\Release\net9.0\scopedcss\bundle\GitTest.styles.css
+D:\giteaTest\GitTest\obj\Release\net9.0\staticwebassets.build.json
+D:\giteaTest\GitTest\obj\Release\net9.0\staticwebassets.build.json.cache
+D:\giteaTest\GitTest\obj\Release\net9.0\staticwebassets.development.json
+D:\giteaTest\GitTest\obj\Release\net9.0\staticwebassets.build.endpoints.json
